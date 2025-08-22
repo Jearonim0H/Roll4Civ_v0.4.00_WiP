@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Roll4Civ",
+    "slug": "roll4civ",
+    "version": "0.4.00",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#0f0f10" },
+    "android": {
+      "package": "com.roll4civ.game",
+      "versionCode": 300
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "sdkVersion": "53.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "da5f3e4f-22eb-4fd8-ab68-0ad0d482d5a6"
+      }
+    },
+    "owner": "jearonim0h"
+  }
+}

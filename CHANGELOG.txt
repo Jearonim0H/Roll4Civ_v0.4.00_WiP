@@ -1,0 +1,4 @@
+==================CHANGELOG==================
+Version #: V0.4.01
+- Added highlight to currently selected action.
+- Soften terrain gates (Bad biome mine/hunt still give results, just lower and potential penalties.)
